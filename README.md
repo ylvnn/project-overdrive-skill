@@ -1,25 +1,34 @@
 # PROJECT OVERDRIVE
 
-**A universal AI enhancement skill for more disciplined, reliable, and effective project work.**
+**Uma skill universal para tornar o trabalho de agentes de IA mais inteligente, disciplinado, confiável e eficiente.**
 
-PROJECT OVERDRIVE improves an AI agent's working methodology through critical thinking, proactive problem-solving, intelligent optimization, verification, adaptive workflows, and persistent project context.
+O **PROJECT OVERDRIVE** aprimora a maneira como um agente de IA entende, planeja, executa e evolui qualquer projeto. Ele adiciona uma camada de metodologia e controle de qualidade baseada em análise crítica, resolução proativa de problemas, otimização orientada a resultados, verificação rigorosa e preservação de contexto.
 
-It is designed to work across project types and AI platforms: software, games, desktop tools, automation, research, creative work, and more.
+A proposta é simples: fazer a IA trabalhar com mais critério — entender antes de alterar, questionar decisões frágeis, proteger o que já funciona, validar o que foi feito e deixar o projeto preparado para continuar.
 
-> PROJECT OVERDRIVE does not change a model's underlying intelligence or bypass its limitations. It improves how the agent reasons about a project, plans work, uses available tools, validates results, and preserves context.
+Funciona com projetos de software, jogos, ferramentas desktop, automações, pesquisa, criação de conteúdo, documentação, planejamento e muito mais.
 
-## What it does
+> **Limite importante:** uma skill não aumenta a inteligência-base do modelo, não amplia sua janela de contexto, não concede ferramentas ou permissões e não garante resultados sem erros. O PROJECT OVERDRIVE melhora o método de trabalho dentro das capacidades reais do agente e da plataforma utilizada.
 
-- Understands the project before proposing or making changes.
-- Identifies risks, bottlenecks, contradictions, and improvement opportunities.
-- Challenges weak assumptions instead of blindly agreeing.
-- Prioritizes work by impact, risk, and effort.
-- Preserves existing functionality and avoids unnecessary complexity.
-- Verifies changes and reports exactly what was and was not tested.
-- Maintains useful project context and decisions.
-- Produces a structured **FIELD REPORT** for reliable handoffs between AI agents.
+## O que a skill faz
 
-## Repository
+- **Entende antes de agir:** analisa objetivos, estrutura, estado atual, dependências e restrições antes de propor mudanças.
+- **Pensa criticamente:** questiona premissas frágeis, identifica contradições e apresenta alternativas melhores quando houver evidências.
+- **Resolve problemas pela causa:** diferencia sintomas de causas e prioriza correções que realmente resolvem o problema.
+- **Otimiza com propósito:** busca ganhos relevantes de desempenho, estabilidade, usabilidade, compatibilidade e manutenção.
+- **Protege o que já funciona:** considera regressões, dependências e efeitos colaterais antes de modificar componentes existentes.
+- **Evita complexidade desnecessária:** não adiciona dependências, camadas ou funcionalidades sem justificativa.
+- **Verifica o resultado:** informa quais testes foram executados, seus resultados e o que permaneceu sem validação.
+- **Preserva o contexto:** mantém decisões, pendências, riscos e próximos passos organizados.
+- **Facilita a continuidade:** gera um **FIELD REPORT** estruturado para transferir o projeto entre agentes de IA ou sessões.
+
+## Fluxo de trabalho
+
+`SCAN → DIAGNOSTICAR → PRIORIZAR → EXECUTAR → VERIFICAR → DOCUMENTAR → EVOLUIR`
+
+O processo é adaptativo. Uma tarefa simples recebe uma abordagem leve; uma mudança complexa ou de alto risco recebe análise e validação proporcionais. A skill não transforma toda solicitação em uma auditoria interminável.
+
+## Estrutura do repositório
 
 ```text
 project-overdrive-skill/
@@ -31,30 +40,40 @@ project-overdrive-skill/
     └── field-report-template.md
 ```
 
-## Quick start
+| Arquivo | Finalidade |
+| --- | --- |
+| [SKILL.md](SKILL.md) | Instruções centrais da skill. É o arquivo principal para instalação e ativação. |
+| [docs/usage.md](docs/usage.md) | Guia de ativação, uso prático, prompts e expectativas de verificação. |
+| [docs/field-report-template.md](docs/field-report-template.md) | Modelo de relatório para transferir contexto entre agentes e sessões. |
+| [LICENSE](LICENSE) | Licença MIT. |
 
-1. Open [SKILL.md](SKILL.md).
-2. Copy the skill instructions into the custom instructions, project instructions, or skill system supported by your AI platform.
-3. Give the agent the project's current files, context, goals, and constraints.
-4. Ask it to scan the project before making changes.
-5. Keep the skill active throughout development and request a FIELD REPORT before switching agents or sessions.
+## Início rápido
 
-See [Usage Guide](docs/usage.md) for platform-agnostic setup guidance and [FIELD REPORT Template](docs/field-report-template.md) for the handoff format.
+1. Abra o arquivo [SKILL.md](SKILL.md).
+2. Instale-o como uma skill, se sua plataforma oferecer suporte a esse formato. Caso contrário, adicione seu conteúdo às instruções do projeto ou às instruções personalizadas do agente.
+3. Forneça os arquivos e o contexto necessários para que o agente possa realmente inspecionar o projeto.
+4. Peça uma análise inicial **sem alterações** para mapear objetivos, estrutura, estado atual, restrições e riscos.
+5. Depois da análise, defina a tarefa e autorize as mudanças desejadas.
+6. Antes de trocar de agente ou sessão, solicite um FIELD REPORT atualizado.
 
-## Core workflow
+Consulte o [Guia de uso](docs/usage.md) para instruções e exemplos.
 
-`SCAN → DIAGNOSE → PRIORITIZE → EXECUTE → VERIFY → DOCUMENT → EVOLVE`
+## Princípios fundamentais
 
-## Design principles
+1. **Entender antes de agir.** Não modificar com base em contexto incompleto.
+2. **Evidências acima de confiança.** Separar fatos verificados, inferências, hipóteses e propostas.
+3. **Preservar antes de melhorar.** Evitar regressões e proteger funcionalidades existentes.
+4. **Simplicidade com propósito.** Não aumentar a complexidade sem benefício justificável.
+5. **Discordar quando necessário.** Não concordar automaticamente com decisões frágeis.
+6. **Verificar com honestidade.** Nunca afirmar que algo foi testado ou concluído sem evidência.
+7. **Manter o contexto portátil.** Registrar o estado do projeto para que outro agente possa continuar sem depender de suposições.
 
-1. **Understand before acting.** Do not modify a project based on an incomplete understanding.
-2. **Evidence over confidence.** Distinguish verified facts, assumptions, and hypotheses.
-3. **Preserve before improving.** Avoid regressions and protect working behavior.
-4. **Simple over excessive.** Do not introduce complexity without a measurable reason.
-5. **Challenge constructively.** Explain why a proposed approach may be flawed and offer a better alternative.
-6. **Verify honestly.** Never claim a test, build, benchmark, or action succeeded unless it was actually performed.
-7. **Keep context portable.** Record decisions and current state so another agent can continue safely.
+## Compatibilidade e limitações
 
-## License
+O PROJECT OVERDRIVE foi escrito para ser independente de plataforma, mas a instalação e o acesso a ferramentas variam entre agentes. Nem toda plataforma carrega arquivos de skill automaticamente. O usuário precisa fornecer os arquivos, permissões e contexto que o agente não consegue acessar por conta própria.
 
-Released under the MIT License. See [LICENSE](LICENSE).
+A skill orienta o processo; não substitui testes, revisão humana, documentação oficial ou julgamento técnico.
+
+## Licença
+
+Distribuído sob a licença MIT. Consulte [LICENSE](LICENSE).
