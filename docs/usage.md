@@ -1,88 +1,109 @@
-# Usage Guide
+# Guia de uso
 
-PROJECT OVERDRIVE is intended to stay active throughout project work, not just for a single prompt.
+O PROJECT OVERDRIVE foi pensado para acompanhar o desenvolvimento de um projeto ao longo do tempo — não apenas responder a uma solicitação isolada.
 
-## 1. Install or activate
+## 1. Instalação e ativação
 
-The exact installation method depends on the AI platform. Use the method that platform supports:
+O método exato depende da plataforma de IA utilizada:
 
-- **Skill-capable agents:** add this repository's `SKILL.md` as a skill.
-- **Project instruction systems:** place the contents of `SKILL.md` in the project's instruction file or custom project instructions.
-- **Custom GPTs or assistants:** add the instructions to the assistant's configuration if supported.
-- **Plain chat interfaces:** provide `SKILL.md` at the start of the project or session, then attach the current project context.
+- **Agentes compatíveis com skills:** instale ou adicione o arquivo `SKILL.md` como uma skill, seguindo o formato aceito pela plataforma.
+- **Instruções de projeto:** copie o conteúdo de `SKILL.md` para o arquivo de instruções do projeto ou para as instruções personalizadas do agente.
+- **Assistentes personalizados:** adicione as instruções à configuração do assistente, caso esse recurso esteja disponível.
+- **Chat comum:** forneça o arquivo `SKILL.md` no início da sessão e disponibilize os arquivos e o contexto atual do projeto.
 
-Do not assume every platform supports the same skill format or automatically loads repository files.
+Não presuma que todas as plataformas reconhecem o mesmo formato ou carregam automaticamente os arquivos deste repositório. Confirme como a plataforma escolhida recebe instruções.
 
-## 2. When to use it
+## 2. Quando utilizar
 
-Activate PROJECT OVERDRIVE when:
+Ative o PROJECT OVERDRIVE para:
 
-- Starting a new project and establishing its structure.
-- Taking over an existing project.
-- Debugging or investigating an issue.
-- Improving performance or resource usage.
-- Reviewing architecture, code, design, or workflow.
-- Adding features to an existing system.
-- Preparing a release or checking compatibility.
-- Managing a project with many dependencies or decisions.
-- Moving work between AI agents or sessions.
+- Iniciar um projeto e definir sua estrutura.
+- Assumir um projeto já existente.
+- Investigar bugs e problemas difíceis de diagnosticar.
+- Melhorar desempenho e consumo de recursos.
+- Revisar arquitetura, código, design ou processos.
+- Adicionar funcionalidades sem comprometer o que já existe.
+- Preparar uma versão para lançamento.
+- Verificar compatibilidade e estabilidade.
+- Organizar projetos com muitas dependências e decisões.
+- Transferir o trabalho para outro agente ou sessão de IA.
 
-For a trivial one-off question, a full project audit is unnecessary.
+Para uma pergunta simples e isolada, não é necessário executar uma auditoria completa.
 
-## 3. Recommended first prompt
+## 3. Primeiro uso: análise sem alterações
 
-After activating the skill, provide the project files or access needed and use a prompt such as:
+Depois de ativar a skill e fornecer os arquivos ou acessos necessários, utilize este prompt:
 
-> Apply PROJECT OVERDRIVE to this project. First scan the available context and explain the project's purpose, structure, current state, constraints, and biggest risks. Do not modify anything yet. Identify the highest-impact improvement opportunities and propose a prioritized plan. Clearly separate verified facts from assumptions.
+> Aplique o PROJECT OVERDRIVE a este projeto. Primeiro, inspecione todo o contexto que estiver realmente disponível e explique o objetivo, a estrutura, o estado atual, as restrições, as dependências e os principais riscos. Não altere nenhum arquivo nem execute ações destrutivas nesta etapa. Identifique as oportunidades de maior impacto e apresente um plano priorizado. Separe claramente fatos verificados, inferências e suposições.
 
-This establishes a baseline before changes are made.
+Essa primeira etapa cria uma referência do estado atual antes de qualquer mudança.
 
-## 4. During development
+## 4. Durante o desenvolvimento
 
-For each substantial task, state the desired outcome and any constraints. For example:
+Em cada tarefa relevante, informe o resultado desejado e as restrições importantes.
 
-> Improve startup performance without changing the user-facing behavior. Inspect the current implementation first, identify the likely bottleneck, propose the smallest effective change, then implement and verify it. Report what changed and which checks actually ran.
+**Exemplo — otimização:**
 
-Useful requests include:
+> Melhore o tempo de inicialização sem alterar o comportamento visível para o usuário. Inspecione a implementação atual, identifique gargalos prováveis e proponha a menor mudança eficaz. Depois de implementar, execute as verificações disponíveis e informe exatamente o que mudou, quais testes foram executados e o que não pôde ser verificado.
 
-- "Audit this feature for reliability and edge cases."
-- "Find the root cause before proposing a fix."
-- "Review this plan critically and identify weak assumptions."
-- "Look for performance improvements that can be measured."
-- "Check whether this change can break existing functionality."
-- "Update the project context with the decisions made."
+**Exemplo — depuração:**
 
-The agent should adapt its process to the task and avoid unnecessary ceremony.
+> Investigue a causa-raiz deste erro antes de sugerir uma correção. Analise os arquivos e logs disponíveis, diferencie fatos de hipóteses e não faça alterações até apresentar o diagnóstico e o plano.
 
-## 5. Before switching AI agents or sessions
+**Exemplo — revisão crítica:**
 
-Ask:
+> Revise esta solução com pensamento crítico. Procure premissas frágeis, problemas de arquitetura, riscos de compatibilidade e complexidade desnecessária. Não concorde automaticamente com minhas escolhas: justifique os problemas encontrados e recomende uma alternativa quando houver uma melhor.
 
-> Generate a complete PROJECT OVERDRIVE FIELD REPORT using the repository template. Make it self-contained and include the exact current state, changes, decisions, environment, known issues, tests and results, remaining tasks, warnings, and the first actions the next agent should take. Do not guess missing details.
+**Exemplo — prevenção de regressões:**
 
-Give the resulting report and the relevant project files to the next agent. A report does not replace source files, logs, or other evidence the next agent needs.
+> Quero adicionar esta funcionalidade sem quebrar o comportamento existente. Identifique os componentes afetados e suas dependências, implemente uma mudança focada e verifique os fluxos que podem sofrer regressões.
 
-## 6. Verification expectations
+**Exemplo — atualização de contexto:**
 
-A good completion report should state:
+> Atualize o registro do projeto com as decisões tomadas, alterações concluídas, testes e resultados, problemas conhecidos e próximos passos. Não inclua informações que não foram confirmadas.
 
-- What was changed
-- Why it was changed
-- Which files or components were affected
-- Which tests or checks were actually run
-- The exact result of those checks
-- What was not tested
-- Remaining risks or follow-up work
+Outras solicitações úteis:
 
-"Looks good" is not a substitute for verification. If a test could not be run, the agent should say so.
+- “Audite esta funcionalidade em busca de falhas e casos extremos.”
+- “Encontre a causa do problema antes de propor uma solução.”
+- “Identifique gargalos que possam ser medidos.”
+- “Verifique se esta alteração é compatível com as versões utilizadas.”
+- “Encontre uma solução mais simples sem perder os requisitos.”
+- “Revise o projeto e atualize as prioridades.”
 
-## 7. Practical limits
+O agente deve ajustar a profundidade da análise ao risco e à complexidade da tarefa.
 
-PROJECT OVERDRIVE cannot:
-- Increase the base intelligence or context window of an AI model.
-- Grant access to files, applications, networks, or tools that the agent does not have.
-- Guarantee correctness or eliminate all bugs.
-- Override platform policies, permissions, or safety restrictions.
-- Preserve project state automatically if the platform does not provide persistent storage.
+## 5. Antes de trocar de IA ou sessão
 
-Its purpose is to improve the agent's process: better understanding, decisions, execution discipline, verification, and handoff quality.
+Solicite:
+
+> Gere um PROJECT OVERDRIVE FIELD REPORT completo usando o modelo do repositório. O relatório deve ser autossuficiente e registrar o estado real do projeto, alterações exatas, decisões, ambiente, problemas conhecidos, testes e resultados, tarefas pendentes, alertas e as primeiras ações que o próximo agente deve executar. Não invente informações ausentes e marque o que não foi verificado.
+
+Entregue o relatório e os arquivos relevantes ao próximo agente. O FIELD REPORT organiza o contexto, mas não substitui código-fonte, arquivos, logs ou evidências necessários para continuar o trabalho.
+
+## 6. O que uma boa verificação deve informar
+
+Ao concluir uma tarefa, o agente deve deixar claro:
+
+- O que foi alterado.
+- Por que a alteração foi feita.
+- Quais arquivos ou componentes foram afetados.
+- Quais testes ou verificações foram realmente executados.
+- O resultado exato de cada verificação.
+- O que não foi testado e por quê.
+- Quais riscos ou tarefas de acompanhamento permanecem.
+
+“Parece funcionar” não equivale a um teste aprovado. Se uma verificação não puder ser executada, isso deve ser informado.
+
+## 7. Limitações práticas
+
+O PROJECT OVERDRIVE não consegue:
+
+- Aumentar a inteligência-base ou a janela de contexto do modelo.
+- Conceder acesso a arquivos, aplicativos, redes, serviços ou ferramentas indisponíveis.
+- Garantir que o código ou qualquer outro resultado esteja correto.
+- Eliminar todos os bugs ou substituir testes e revisão humana.
+- Ignorar políticas, permissões ou restrições da plataforma.
+- Salvar o estado do projeto automaticamente quando a plataforma não oferece armazenamento persistente.
+
+A finalidade é melhorar o processo de trabalho: compreensão, tomada de decisão, execução disciplinada, verificação e transferência de contexto.
