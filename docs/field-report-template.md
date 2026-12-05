@@ -1,136 +1,136 @@
 # PROJECT OVERDRIVE — FIELD REPORT
 
-> Purpose: transfer enough verified project context for another AI agent or work session to continue safely and effectively.
+> **Objetivo:** transferir contexto suficiente e verificável para que outro agente de IA ou outra sessão possa continuar o projeto com segurança e precisão.
 >
-> Instructions: replace every bracketed placeholder with known information. If something is unknown or was not checked, write `Unknown`, `Not checked`, or `Not applicable`. Do not invent details.
+> **Instruções:** substitua todos os campos entre colchetes por informações conhecidas. Se algo for desconhecido ou não tiver sido verificado, escreva `Desconhecido`, `Não verificado` ou `Não se aplica`. Não invente detalhes.
 
-## 1. Project identity
+## 1. Identidade do projeto
 
-- **Project name:** [Name]
-- **Project type:** [Software / game / desktop tool / research / creative / other]
-- **Repository or location:** [URL or path]
-- **Main objective:** [What the project is meant to achieve]
-- **Definition of success:** [Observable result]
-- **Current phase:** [Planning / development / testing / maintenance / released]
+- **Nome do projeto:** [Nome]
+- **Tipo de projeto:** [Software / jogo / ferramenta desktop / pesquisa / criativo / outro]
+- **Repositório ou localização:** [URL ou caminho]
+- **Objetivo principal:** [O que o projeto pretende alcançar]
+- **Critério de sucesso:** [Resultado observável]
+- **Etapa atual:** [Planejamento / desenvolvimento / testes / manutenção / lançado]
 
-## 2. Current state
+## 2. Estado atual
 
-- **Overall status:** [Current condition]
-- **Last confirmed working state:** [Version, commit, date, or description]
-- **What currently works:** [Verified functionality]
-- **What is incomplete:** [Known gaps]
-- **Immediate blocker:** [Blocker or None]
+- **Situação geral:** [Condição atual]
+- **Último estado confirmado como funcional:** [Versão, commit, data ou descrição]
+- **O que funciona atualmente:** [Funcionalidades verificadas]
+- **O que está incompleto:** [Pendências conhecidas]
+- **Bloqueio imediato:** [Bloqueio ou Nenhum]
 
-## 3. Architecture and environment
+## 3. Arquitetura e ambiente
 
-- **Operating system / platform:** [Details]
-- **Languages / frameworks / engines:** [Names and versions]
-- **Runtime / toolchain:** [Versions and relevant configuration]
-- **Dependencies:** [Important dependencies and versions]
-- **Project structure:** [Relevant folders and files]
-- **Architecture:** [How the important components interact]
-- **External services / integrations:** [Details]
-- **Hardware or resource constraints:** [If relevant]
+- **Sistema operacional / plataforma:** [Detalhes]
+- **Linguagens / frameworks / engines:** [Nomes e versões]
+- **Ambiente de execução / ferramentas:** [Versões e configurações relevantes]
+- **Dependências:** [Dependências importantes e versões]
+- **Estrutura do projeto:** [Pastas e arquivos relevantes]
+- **Arquitetura:** [Como os componentes principais se relacionam]
+- **Serviços externos / integrações:** [Detalhes]
+- **Limitações de hardware ou recursos:** [Se relevante]
 
-## 4. Requirements and constraints
+## 4. Requisitos e restrições
 
-- **Must-have requirements:** [List]
-- **Must-preserve behavior:** [List]
-- **Compatibility requirements:** [Platforms, versions, formats]
-- **Budget / deadline / resource limits:** [If relevant]
-- **User preferences:** [Only project-relevant preferences]
-- **Out-of-scope items:** [What must not be added or changed]
+- **Requisitos obrigatórios:** [Lista]
+- **Comportamentos que devem ser preservados:** [Lista]
+- **Requisitos de compatibilidade:** [Plataformas, versões e formatos]
+- **Orçamento / prazo / limites de recursos:** [Se relevante]
+- **Preferências do usuário:** [Somente as que afetam o projeto]
+- **Itens fora do escopo:** [O que não deve ser adicionado ou alterado]
 
-## 5. Completed work
+## 5. Trabalho concluído
 
-| Item | Result | Evidence / reference |
+| Item | Resultado | Evidência / referência |
 | --- | --- | --- |
-| [Task] | [Completed / partial] | [Commit, file, test, or other evidence] |
+| [Tarefa] | [Concluído / parcial] | [Commit, arquivo, teste ou outra evidência] |
 
-## 6. Exact changes made
+## 6. Alterações exatas realizadas
 
-For each significant change:
+Para cada alteração relevante:
 
-- **Change:** [Description]
-- **Files / components:** [Exact paths or names]
-- **Reason:** [Problem solved or objective]
-- **Implementation details:** [Relevant technical details]
-- **Commit / version:** [Identifier, if available]
-- **Revert considerations:** [How to undo safely, if known]
+- **Alteração:** [Descrição]
+- **Arquivos / componentes:** [Caminhos ou nomes exatos]
+- **Motivo:** [Problema resolvido ou objetivo]
+- **Detalhes da implementação:** [Informações técnicas relevantes]
+- **Commit / versão:** [Identificador, se disponível]
+- **Como reverter:** [Procedimento seguro, se conhecido]
 
-## 7. Important decisions
+## 7. Decisões importantes
 
-| Decision | Rationale | Status |
+| Decisão | Justificativa | Situação |
 | --- | --- | --- |
-| [Decision] | [Why it was chosen] | [Confirmed / provisional / needs review] |
+| [Decisão] | [Por que foi escolhida] | [Confirmada / provisória / precisa de revisão] |
 
-Include rejected alternatives when the reason matters for future work.
+Inclua alternativas descartadas quando o motivo da rejeição for importante para o trabalho futuro.
 
-## 8. Known bugs, risks, and limitations
+## 8. Bugs, riscos e limitações conhecidos
 
-| Issue | Impact | Reproduction / evidence | Suggested next step |
+| Problema | Impacto | Reprodução / evidência | Próximo passo sugerido |
 | --- | --- | --- | --- |
-| [Issue] | [Severity and affected area] | [Evidence or Not reproduced] | [Action] |
+| [Problema] | [Gravidade e área afetada] | [Evidência ou Não reproduzido] | [Ação] |
 
-Include technical debt, fragile dependencies, security concerns, and known compatibility limitations where relevant.
+Inclua dívida técnica, dependências frágeis, preocupações de segurança e limitações de compatibilidade conhecidas.
 
-## 9. Tests and verification
+## 9. Testes e verificações
 
-| Check | Environment | Result | Evidence / notes |
+| Verificação | Ambiente | Resultado | Evidência / observações |
 | --- | --- | --- | --- |
-| [Test, build, benchmark, review] | [Version / setup] | [Passed / failed / not run] | [Output or explanation] |
+| [Teste, build, benchmark ou revisão] | [Versão / configuração] | [Aprovado / falhou / não executado] | [Saída ou explicação] |
 
-- **Checks not performed:** [List and why]
-- **Manual verification:** [What was actually inspected]
-- **Performance measurements:** [Measured values, method, baseline; or Not measured]
+- **Verificações não realizadas:** [Lista e motivo]
+- **Validação manual:** [O que foi realmente inspecionado]
+- **Medições de desempenho:** [Valores, método e referência; ou Não medido]
 
-Never label a test as passed unless it was actually executed and its result observed.
+Nunca marque um teste como aprovado sem tê-lo executado e observado o resultado.
 
-## 10. Unfinished work
+## 10. Trabalho pendente
 
-| Task | Priority | Dependencies | Current status |
+| Tarefa | Prioridade | Dependências | Situação atual |
 | --- | --- | --- | --- |
-| [Task] | [Critical / high / medium / low] | [Dependency or None] | [Status] |
+| [Tarefa] | [Crítica / alta / média / baixa] | [Dependência ou Nenhuma] | [Situação] |
 
-## 11. Recommended next actions
+## 11. Próximas ações recomendadas
 
-List concrete actions in execution order.
+Liste ações concretas na ordem em que devem ser executadas.
 
-1. **[Action]** — [Reason, expected result, and verification]
-2. **[Action]** — [Reason, expected result, and verification]
-3. **[Action]** — [Reason, expected result, and verification]
+1. **[Ação]** — [Motivo, resultado esperado e forma de verificar]
+2. **[Ação]** — [Motivo, resultado esperado e forma de verificar]
+3. **[Ação]** — [Motivo, resultado esperado e forma de verificar]
 
-Identify the first safe action the next agent should take.
+Identifique a primeira ação segura que o próximo agente deve executar.
 
-## 12. Critical warnings
+## 12. Alertas críticos
 
-- [Destructive operations to avoid]
-- [Files, APIs, interfaces, or behavior that must not be changed casually]
-- [Secrets or sensitive information locations — never include the secret values]
-- [Unverified assumptions]
-- [Known environmental limitations]
+- [Operações destrutivas que devem ser evitadas]
+- [Arquivos, APIs, interfaces ou comportamentos que não devem ser alterados sem cuidado]
+- [Locais onde existem credenciais ou informações sensíveis — nunca inclua os valores secretos]
+- [Suposições ainda não verificadas]
+- [Limitações conhecidas do ambiente]
 
-If there are no known warnings, write `None known`.
+Se não houver alertas conhecidos, escreva `Nenhum conhecido`.
 
-## 13. Instructions for the next AI agent
+## 13. Instruções para o próximo agente de IA
 
-- **Start by inspecting:** [Files, paths, logs, or state]
-- **Primary objective:** [Next desired outcome]
-- **Do not:** [Critical restrictions]
-- **Confirm before:** [High-risk or scope-changing actions]
-- **Verification expected:** [Checks to run]
-- **Useful references:** [Documentation, commits, issue links, source references]
+- **Comece inspecionando:** [Arquivos, caminhos, logs ou estado]
+- **Objetivo prioritário:** [Próximo resultado desejado]
+- **Não faça:** [Restrições críticas]
+- **Peça confirmação antes de:** [Ações de alto risco ou mudanças de escopo]
+- **Verificações esperadas:** [Testes que devem ser executados]
+- **Referências úteis:** [Documentação, commits, issues e fontes]
 
-## 14. Report metadata
+## 14. Metadados do relatório
 
-- **Prepared by:** [Agent / person]
-- **Date:** [YYYY-MM-DD]
-- **Project version / commit:** [Identifier or Unknown]
-- **Confidence in report:** [High / medium / low, with reason]
-- **Information requiring revalidation:** [List]
+- **Preparado por:** [Agente / pessoa]
+- **Data:** [AAAA-MM-DD]
+- **Versão / commit do projeto:** [Identificador ou Desconhecido]
+- **Confiança no relatório:** [Alta / média / baixa, com justificativa]
+- **Informações que precisam ser revalidadas:** [Lista]
 
 ---
 
-## Handoff summary
+## Resumo para transferência
 
-[Write a concise paragraph that explains what the project is, where it stands, what matters most, and exactly what the next agent should do first.]
+[Escreva um parágrafo conciso explicando o que é o projeto, em que estado se encontra, o que é mais importante preservar e exatamente o que o próximo agente deve fazer primeiro.]
